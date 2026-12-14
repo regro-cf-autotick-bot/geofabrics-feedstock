@@ -1,5 +1,5 @@
 {% set name = "geofabrics" %}
-{% set version = "1.1.29" %}
+{% set version = "1.1.32" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/geofabrics-{{ version }}.tar.gz
-  sha256: 5e44f76bb3d76b0e759043f75bbf7354f664210554b759eb75a3ccbd00e6fea3
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/geofabrics-{{ version }}.tar.gz
+  sha256: ea3677300179c39f9c3cf494bdccbcf973c79d6621c05bd782ed122b2b9fb48c
 
 build:
   noarch: python
